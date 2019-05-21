@@ -30,6 +30,6 @@ Sorry but this is gonna be a little more difficult to install since the deployme
 3. in your factomd folder, add a new remote repository: `git remote add factomize https://github.com/WhoSoup/factomd`
 4. get the modified factomd branch: `git fetch factomize && git checkout factomize/FACTOMIZE_new_p2p`
 5. install with `go install` or following your usual docker installation
-6. (as a follower) connect to the testnet with the [default config](https://github.com/FactomProject/factomd-testnet-toolkit/blob/master/factomd.conf.EXAMPLE) and default command: `factomd -network=CUSTOM -customnet=fct_community_test -loglvl=warning`
+6. (as a follower) connect to the testnet with the [default config](https://github.com/FactomProject/factomd-testnet-toolkit/blob/master/factomd.conf.EXAMPLE) in `~/.factom/m2/` and default command: `factomd -network=CUSTOM -customnet=fct_community_test -loglvl=warning`
 
 I'm not very familiar with deployment to servers so if anyone more familiar with building/docker/etc would like to improve this, please let me know.
